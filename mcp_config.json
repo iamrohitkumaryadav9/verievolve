@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "verievolve-sandbox": {
+      "command": "<WORKSPACE_ROOT>/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "src.mcp_servers.sandbox_server",
+        "--sandbox=subprocess"
+      ],
+      "env": {
+        "PYTHONPATH": "<WORKSPACE_ROOT>",
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "VERIEVOLVE_DB_PATH": "<WORKSPACE_ROOT>/runs/phase5_demo.db",
+        "VERIEVOLVE_DOCKER_IMAGE": "verievolve-sandbox:slim"
+      }
+    },
+    "verievolve-verifier": {
+      "command": "<WORKSPACE_ROOT>/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "src.mcp_servers.verifier_server"
+      ],
+      "env": {
+        "PYTHONPATH": "<WORKSPACE_ROOT>",
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "VERIEVOLVE_Z3_TIMEOUT_MS": "10000"
+      }
+    },
+    "verievolve-archive": {
+      "command": "<WORKSPACE_ROOT>/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "src.mcp_servers.archive_app_server"
+      ],
+      "env": {
+        "PYTHONPATH": "<WORKSPACE_ROOT>",
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "VERIEVOLVE_DB_PATH": "<WORKSPACE_ROOT>/runs/phase5_demo.db"
+      }
+    }
+  }
+}

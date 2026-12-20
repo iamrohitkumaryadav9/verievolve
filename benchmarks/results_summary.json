@@ -1,0 +1,721 @@
+{
+  "total_runs": 30,
+  "model": "llama3.2:3b",
+  "total_wall_clock_s": 1648.8,
+  "configs": {
+    "sorting_networks": {
+      "B1": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 8.333333333333334,
+          "std": 14.433756729740644,
+          "min": 0.0,
+          "max": 25.0,
+          "iqr": 12.5
+        },
+        "wall_clock_s": {
+          "mean": 72.98933333333333,
+          "std": 24.547248202870588,
+          "min": 50.252,
+          "max": 99.015,
+          "iqr": 24.381500000000003
+        },
+        "total_tokens": {
+          "mean": 1880.0,
+          "std": 116.56757696718243,
+          "min": 1754.0,
+          "max": 1984.0,
+          "iqr": 115.0
+        },
+        "llm_calls": {
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "best_size": {
+          "mean": 15.0,
+          "std": 0.0,
+          "min": 15.0,
+          "max": 15.0,
+          "iqr": 0.0
+        },
+        "best_depth": {
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "iqr": 0.0
+        },
+        "optimality_gap_pct": {
+          "mean": 25.0,
+          "std": 0.0,
+          "min": 25.0,
+          "max": 25.0,
+          "iqr": 0.0
+        }
+      },
+      "B2": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 25.0,
+          "std": 25.0,
+          "min": 0.0,
+          "max": 50.0,
+          "iqr": 25.0
+        },
+        "wall_clock_s": {
+          "mean": 80.96233333333333,
+          "std": 13.503083586104816,
+          "min": 71.168,
+          "max": 96.366,
+          "iqr": 12.59899999999999
+        },
+        "total_tokens": {
+          "mean": 2008.0,
+          "std": 131.46482419263336,
+          "min": 1899.0,
+          "max": 2154.0,
+          "iqr": 127.5
+        },
+        "llm_calls": {
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "best_size": {
+          "mean": 15.0,
+          "std": 0.0,
+          "min": 15.0,
+          "max": 15.0,
+          "iqr": 0.0
+        },
+        "best_depth": {
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "iqr": 0.0
+        },
+        "optimality_gap_pct": {
+          "mean": 25.0,
+          "std": 0.0,
+          "min": 25.0,
+          "max": 25.0,
+          "iqr": 0.0
+        }
+      },
+      "B3": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 33.58923333333333,
+          "std": 2.8767552560712106,
+          "min": 30.2857,
+          "max": 35.5422,
+          "iqr": 2.6282500000000013
+        },
+        "wall_clock_s": {
+          "mean": 4.47,
+          "std": 0.7469645239233252,
+          "min": 3.816,
+          "max": 5.284,
+          "iqr": 0.734
+        },
+        "total_tokens": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 2.0,
+          "std": 0.0,
+          "min": 2.0,
+          "max": 2.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 5.0,
+          "std": 0.0,
+          "min": 5.0,
+          "max": 5.0,
+          "iqr": 0.0
+        },
+        "best_size": {
+          "mean": 15.0,
+          "std": 0.0,
+          "min": 15.0,
+          "max": 15.0,
+          "iqr": 0.0
+        },
+        "best_depth": {
+          "mean": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "iqr": 0.0
+        },
+        "optimality_gap_pct": {
+          "mean": 25.0,
+          "std": 0.0,
+          "min": 25.0,
+          "max": 25.0,
+          "iqr": 0.0
+        }
+      },
+      "B4": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 49.5935,
+          "std": 3.09319749611951,
+          "min": 46.988,
+          "max": 53.012,
+          "iqr": 3.0120000000000005
+        },
+        "wall_clock_s": {
+          "mean": 52.09466666666666,
+          "std": 26.58012342584837,
+          "min": 22.782,
+          "max": 74.63,
+          "iqr": 25.924000000000007
+        },
+        "total_tokens": {
+          "mean": 1300.6666666666667,
+          "std": 516.3625986972074,
+          "min": 717.0,
+          "max": 1698.0,
+          "iqr": 490.5
+        },
+        "llm_calls": {
+          "mean": 3.3333333333333335,
+          "std": 1.1547005383792515,
+          "min": 2.0,
+          "max": 4.0,
+          "iqr": 1.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 7.666666666666667,
+          "std": 2.309401076758503,
+          "min": 5.0,
+          "max": 9.0,
+          "iqr": 2.0
+        },
+        "voyager_primitives": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "best_size": {
+          "mean": 15.0,
+          "std": 0.0,
+          "min": 15.0,
+          "max": 15.0,
+          "iqr": 0.0
+        },
+        "best_depth": {
+          "mean": 9.0,
+          "std": 0.0,
+          "min": 9.0,
+          "max": 9.0,
+          "iqr": 0.0
+        },
+        "optimality_gap_pct": {
+          "mean": 25.0,
+          "std": 0.0,
+          "min": 25.0,
+          "max": 25.0,
+          "iqr": 0.0
+        }
+      },
+      "B5": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 33.46393333333334,
+          "std": 3.0505974272809806,
+          "min": 29.9435,
+          "max": 35.3293,
+          "iqr": 2.6929000000000016
+        },
+        "wall_clock_s": {
+          "mean": 100.77733333333333,
+          "std": 26.69811892874353,
+          "min": 71.329,
+          "max": 123.4,
+          "iqr": 26.0355
+        },
+        "total_tokens": {
+          "mean": 2564.3333333333335,
+          "std": 1071.7771845553223,
+          "min": 1395.0,
+          "max": 3500.0,
+          "iqr": 1052.5
+        },
+        "llm_calls": {
+          "mean": 3.6666666666666665,
+          "std": 1.5275252316519465,
+          "min": 2.0,
+          "max": 5.0,
+          "iqr": 1.5
+        },
+        "a2a_tasks_completed": {
+          "mean": 11.333333333333334,
+          "std": 3.7859388972001824,
+          "min": 7.0,
+          "max": 14.0,
+          "iqr": 3.5
+        },
+        "voyager_primitives": {
+          "mean": 2.3333333333333335,
+          "std": 0.5773502691896258,
+          "min": 2.0,
+          "max": 3.0,
+          "iqr": 0.5
+        },
+        "voyager_postmortems": {
+          "mean": 5.0,
+          "std": 0.0,
+          "min": 5.0,
+          "max": 5.0,
+          "iqr": 0.0
+        },
+        "best_size": {
+          "mean": 15.0,
+          "std": 0.0,
+          "min": 15.0,
+          "max": 15.0,
+          "iqr": 0.0
+        },
+        "best_depth": {
+          "mean": 8.0,
+          "std": 0.0,
+          "min": 8.0,
+          "max": 8.0,
+          "iqr": 0.0
+        },
+        "optimality_gap_pct": {
+          "mean": 25.0,
+          "std": 0.0,
+          "min": 25.0,
+          "max": 25.0,
+          "iqr": 0.0
+        }
+      }
+    },
+    "bin_packing": {
+      "B1": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 75.0,
+          "std": 25.0,
+          "min": 50.0,
+          "max": 100.0,
+          "iqr": 25.0
+        },
+        "wall_clock_s": {
+          "mean": 72.61966666666667,
+          "std": 18.195262909156696,
+          "min": 58.975,
+          "max": 93.278,
+          "iqr": 17.151500000000013
+        },
+        "total_tokens": {
+          "mean": 1515.3333333333333,
+          "std": 20.033305601755625,
+          "min": 1496.0,
+          "max": 1536.0,
+          "iqr": 20.0
+        },
+        "llm_calls": {
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "best_heldout_waste": {
+          "mean": 0.061612,
+          "std": 0.0008487048957087453,
+          "min": 0.061122,
+          "max": 0.062592,
+          "iqr": 0.0007349999999999926
+        },
+        "improvement_vs_ff_pct": {
+          "mean": 4.643766666666667,
+          "std": 1.313298657325642,
+          "min": 3.1273,
+          "max": 5.402,
+          "iqr": 1.1373500000000005
+        },
+        "first_fit_heldout_waste": 0.064612,
+        "best_fit_heldout_waste": 0.061122,
+        "ffd_offline_heldout_waste": 0.040423
+      },
+      "B2": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 100.0,
+          "std": 0.0,
+          "min": 100.0,
+          "max": 100.0,
+          "iqr": 0.0
+        },
+        "wall_clock_s": {
+          "mean": 93.151,
+          "std": 5.564533763038917,
+          "min": 89.457,
+          "max": 99.551,
+          "iqr": 5.046999999999997
+        },
+        "total_tokens": {
+          "mean": 2108.3333333333335,
+          "std": 52.080066564217574,
+          "min": 2072.0,
+          "max": 2168.0,
+          "iqr": 48.0
+        },
+        "llm_calls": {
+          "mean": 4.0,
+          "std": 0.0,
+          "min": 4.0,
+          "max": 4.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "best_heldout_waste": {
+          "mean": 0.061122,
+          "std": 0.0,
+          "min": 0.061122,
+          "max": 0.061122,
+          "iqr": 0.0
+        },
+        "improvement_vs_ff_pct": {
+          "mean": 5.402,
+          "std": 0.0,
+          "min": 5.402,
+          "max": 5.402,
+          "iqr": 0.0
+        },
+        "first_fit_heldout_waste": 0.064612,
+        "best_fit_heldout_waste": 0.061122,
+        "ffd_offline_heldout_waste": 0.040423
+      },
+      "B3": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 98.76543333333332,
+          "std": 1.2345500003375036,
+          "min": 97.5309,
+          "max": 100.0,
+          "iqr": 1.2345499999999987
+        },
+        "wall_clock_s": {
+          "mean": 23.101,
+          "std": 1.5694103988441,
+          "min": 21.413,
+          "max": 24.516,
+          "iqr": 1.5515000000000008
+        },
+        "total_tokens": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 3.6666666666666665,
+          "std": 0.5773502691896258,
+          "min": 3.0,
+          "max": 4.0,
+          "iqr": 0.5
+        },
+        "voyager_postmortems": {
+          "mean": 0.6666666666666666,
+          "std": 0.5773502691896258,
+          "min": 0.0,
+          "max": 1.0,
+          "iqr": 0.5
+        },
+        "best_heldout_waste": {
+          "mean": 0.061150333333333334,
+          "std": 0.0013097298703676791,
+          "min": 0.059855,
+          "max": 0.062474,
+          "iqr": 0.001309500000000005
+        },
+        "improvement_vs_ff_pct": {
+          "mean": 5.358333333333333,
+          "std": 2.027452710504818,
+          "min": 3.3094,
+          "max": 7.3636,
+          "iqr": 2.027099999999999
+        },
+        "first_fit_heldout_waste": 0.064612,
+        "best_fit_heldout_waste": 0.061122,
+        "ffd_offline_heldout_waste": 0.040423
+      },
+      "B4": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 98.76543333333332,
+          "std": 1.2345500003375036,
+          "min": 97.5309,
+          "max": 100.0,
+          "iqr": 1.2345499999999987
+        },
+        "wall_clock_s": {
+          "mean": 25.383333333333336,
+          "std": 1.9378599880624348,
+          "min": 23.554,
+          "max": 27.414,
+          "iqr": 1.9300000000000033
+        },
+        "total_tokens": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "voyager_postmortems": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "best_heldout_waste": {
+          "mean": 0.061150333333333334,
+          "std": 0.0013097298703676791,
+          "min": 0.059855,
+          "max": 0.062474,
+          "iqr": 0.001309500000000005
+        },
+        "improvement_vs_ff_pct": {
+          "mean": 5.358333333333333,
+          "std": 2.027452710504818,
+          "min": 3.3094,
+          "max": 7.3636,
+          "iqr": 2.027099999999999
+        },
+        "first_fit_heldout_waste": 0.064612,
+        "best_fit_heldout_waste": 0.061122,
+        "ffd_offline_heldout_waste": 0.040423
+      },
+      "B5": {
+        "n_seeds": 3,
+        "formal_validity_rate": {
+          "mean": 98.76543333333332,
+          "std": 1.2345500003375036,
+          "min": 97.5309,
+          "max": 100.0,
+          "iqr": 1.2345499999999987
+        },
+        "wall_clock_s": {
+          "mean": 24.050666666666668,
+          "std": 1.526258606309341,
+          "min": 22.358,
+          "max": 25.322,
+          "iqr": 1.4819999999999993
+        },
+        "total_tokens": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "llm_calls": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "iqr": 0.0
+        },
+        "a2a_tasks_completed": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "iqr": 0.0
+        },
+        "voyager_primitives": {
+          "mean": 3.6666666666666665,
+          "std": 0.5773502691896258,
+          "min": 3.0,
+          "max": 4.0,
+          "iqr": 0.5
+        },
+        "voyager_postmortems": {
+          "mean": 0.6666666666666666,
+          "std": 0.5773502691896258,
+          "min": 0.0,
+          "max": 1.0,
+          "iqr": 0.5
+        },
+        "best_heldout_waste": {
+          "mean": 0.061150333333333334,
+          "std": 0.0013097298703676791,
+          "min": 0.059855,
+          "max": 0.062474,
+          "iqr": 0.001309500000000005
+        },
+        "improvement_vs_ff_pct": {
+          "mean": 5.358333333333333,
+          "std": 2.027452710504818,
+          "min": 3.3094,
+          "max": 7.3636,
+          "iqr": 2.027099999999999
+        },
+        "first_fit_heldout_waste": 0.064612,
+        "best_fit_heldout_waste": 0.061122,
+        "ffd_offline_heldout_waste": 0.040423
+      }
+    }
+  }
+}

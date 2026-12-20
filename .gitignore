@@ -1,0 +1,41 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+dist/
+build/
+
+# Type checking, linting & test caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Databases & runtime artifacts
+*.db
+*.db-wal
+*.db-shm
+data/
+runs/
+logs/
+*.jsonl
+
+# Benchmarks & generated raw outputs
+benchmarks/raw_runs/
+
+# UI / Node
+node_modules/
+ui/archive_app/node_modules/
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

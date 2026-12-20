@@ -1,0 +1,64 @@
+flowchart TB
+    subgraph Interactive["Interactive Oracle Brain ($0 API Cost)"]
+        AG["Google Antigravity (Gemini Strategist Oracle)"]
+        APP["MCP App Dashboard<br/>(ui://verievolve/archive.html)<br/>@modelcontextprotocol/ext-apps"]
+        AG <-->|"mcp_config.json (stdio)"| APP
+    end
+
+    subgraph Mesh["Autonomous Offline A2A v1.0 Loopback Mesh (127.0.0.1:8100-8103)"]
+        ORCH["orchestrator_a2a :8100<br/>HybridEngine + Ring Migration<br/>PlateauDetector + CheckpointStore"]
+        MUT["mutator_a2a :8101<br/>ASTDiff Proposals & Repair"]
+        CRIT["critic_a2a :8102<br/>Formal Diagnosis & Failure Rules"]
+        LIB["librarian_a2a :8103<br/>Voyager Skill Library Steward"]
+        ORCH -->|"A2A JSON-RPC"| LIB
+        ORCH -->|"A2A JSON-RPC"| MUT
+        ORCH -->|"A2A JSON-RPC"| CRIT
+    end
+
+    subgraph Inference["Single-Model Local Inference Gatekeeper ($0 API Cost)"]
+        GW["OllamaGateway<br/>asyncio.Semaphore(1)<br/>+ SQLite WAL BEGIN IMMEDIATE Lease"]
+        OLL["Local Ollama (127.0.0.1:11434)<br/>llama3.2:3b (dev/ablations)<br/>qwen2.5-coder:7b (optional profile)"]
+        MUT --> GW --> OLL
+    end
+
+    subgraph MCP["Pooled MCP v2 Servers (stdio, Zero Stdout Pollution)"]
+        SBX_MCP["sandbox_server (MCPServer)<br/>Layer 1: Strict AST Allowlist Gate"]
+        VER_MCP["verifier_server (MCPServer)<br/>Z3 SMT 5.5.0 + Hypothesis 6.155.7"]
+        ARC_MCP["archive_app_server (MCPServer)<br/>Archive CRUD + Lineage DAG + Oracle Submit"]
+    end
+
+    subgraph Containment["Layer 2 Execution Isolation Backends"]
+        WIN["Subprocess Mode (Fast Inner Loop)<br/>sys._base_executable -I<br/>Win32 ctypes Job Object (256 MB, ActiveProcessLimit=1)"]
+        DOC["Docker Mode (Audit / Final Certification)<br/>verievolve-sandbox:slim (169 MB, 65532:65532)<br/>--network=none --read-only --cap-drop=ALL --pids-limit=32"]
+    end
+
+    subgraph Domains["Dual-Track Discovery Domains (ProblemSpec)"]
+        TA["Track A: Sorting Networks (N=6,8,9,10)<br/>Zero-One Principle (Z3 unsat) + PbLe Min Witness"]
+        TB["Track B: Online Bin Packing / VM Placement<br/>Candidate AST-to-Z3 Real/Int + Hypothesis Fuzzing"]
+    end
+
+    subgraph Storage["Lightweight Persistence & Observability (< 2.5 GB Total)"]
+        SQL["SQLite WAL Database<br/>runs, candidates, map_elites_cells,<br/>skills + skills_fts (BM25), a2a_tasks (Protobuf),<br/>checkpoints, ollama_lease"]
+        OTEL["OpenTelemetry JSONL Spans<br/>+ Deterministic Event Sourcing"]
+    end
+
+    AG <-->|"stdio JSON-RPC"| ARC_MCP
+    AG <-->|"stdio JSON-RPC"| VER_MCP
+    AG <-->|"stdio JSON-RPC"| SBX_MCP
+    ARC_MCP --> APP
+
+    CRIT -->|"Dedicated-Task MCPClientPool"| SBX_MCP
+    CRIT -->|"Dedicated-Task MCPClientPool"| VER_MCP
+
+    SBX_MCP --> WIN
+    SBX_MCP --> DOC
+    VER_MCP --> TA
+    VER_MCP --> TB
+
+    ORCH --> SQL
+    LIB --> SQL
+    ARC_MCP --> SQL
+    GW --> SQL
+    ORCH --> OTEL
+    CRIT --> OTEL
+    MUT --> OTEL
